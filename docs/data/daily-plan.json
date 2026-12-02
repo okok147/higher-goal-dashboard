@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-01T11:42:41.730Z",
-  "date_local": "2026-12-01",
-  "weekday": "Tuesday",
+  "generated_at_utc": "2026-12-02T18:09:07.483Z",
+  "date_local": "2026-12-03",
+  "weekday": "Thursday",
   "timezone": "Asia/Hong_Kong",
-  "objective": "Improve offer quality and move pipeline forward.",
+  "objective": "Convert effort into opportunities with disciplined execution.",
   "top_priorities": [
-    "Upgrade one client-facing asset",
-    "Do one focused outreach sprint",
-    "Track responses and book next follow-ups"
+    "Ship one monetizable deliverable",
+    "Run one outreach + follow-up block",
+    "Complete risk-controlled trading review"
   ],
   "schedule": [
     {
@@ -28,15 +28,15 @@
     },
     {
       "time": "19:20-20:20",
-      "title": "Offer/portfolio improvement"
+      "title": "Build/ship client deliverable"
     },
     {
       "time": "20:20-21:20",
-      "title": "Outreach sprint"
+      "title": "Outreach + follow-ups"
     },
     {
       "time": "21:20-22:00",
-      "title": "CRM update + prop-firm review"
+      "title": "Prop-firm review (rules first)"
     }
   ],
   "accountability": "Win today by completing top priorities before low-value tasks."
