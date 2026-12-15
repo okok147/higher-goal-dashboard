@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-14T10:39:01.739Z",
-  "date_local": "2026-12-14",
-  "weekday": "Monday",
+  "generated_at_utc": "2026-12-15T16:42:05.690Z",
+  "date_local": "2026-12-16",
+  "weekday": "Wednesday",
   "timezone": "Asia/Hong_Kong",
-  "objective": "Set weekly direction and execute one high-leverage business block.",
+  "objective": "Maintain athletic progress while keeping business momentum.",
   "top_priorities": [
-    "Lock weekly KPI targets and top 3 outcomes",
-    "Complete one deep skill-building block",
-    "Send first outreach batch for the week"
+    "Complete Kilterboard session with quality movement",
+    "Finish one compact business task before climbing",
+    "Protect recovery and sleep"
   ],
   "schedule": [
     {
@@ -27,16 +27,12 @@
       "title": "Recovery, dinner, short reset"
     },
     {
-      "time": "19:20-20:20",
-      "title": "Weekly planning + KPI setup"
+      "time": "19:20-21:50",
+      "title": "Kilterboard session (2.5h)"
     },
     {
-      "time": "20:20-21:20",
-      "title": "Business build sprint"
-    },
-    {
-      "time": "21:20-22:00",
-      "title": "Outreach + daily review"
+      "time": "21:50-22:00",
+      "title": "Cooldown + tomorrow setup"
     }
   ],
   "accountability": "Win today by completing top priorities before low-value tasks."
