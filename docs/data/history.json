@@ -1,10 +1,5 @@
 [
   {
-    "date_local": "2026-09-21",
-    "weekday": "Monday",
-    "objective": "Set weekly direction and execute one high-leverage business block."
-  },
-  {
     "date_local": "2026-09-22",
     "weekday": "Tuesday",
     "objective": "Improve offer quality and move pipeline forward."
@@ -448,5 +443,10 @@
     "date_local": "2026-12-21",
     "weekday": "Monday",
     "objective": "Set weekly direction and execute one high-leverage business block."
+  },
+  {
+    "date_local": "2026-12-22",
+    "weekday": "Tuesday",
+    "objective": "Improve offer quality and move pipeline forward."
   }
 ]
