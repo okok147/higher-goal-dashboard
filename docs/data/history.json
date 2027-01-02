@@ -1,10 +1,5 @@
 [
   {
-    "date_local": "2026-10-02",
-    "weekday": "Friday",
-    "objective": "Close the week strong with relationship, finance, and plan quality."
-  },
-  {
     "date_local": "2026-10-03",
     "weekday": "Saturday",
     "objective": "Drive compounding through one deep build sprint and one recovery block."
@@ -448,5 +443,10 @@
     "date_local": "2027-01-01",
     "weekday": "Friday",
     "objective": "Close the week strong with relationship, finance, and plan quality."
+  },
+  {
+    "date_local": "2027-01-02",
+    "weekday": "Saturday",
+    "objective": "Drive compounding through one deep build sprint and one recovery block."
   }
 ]
